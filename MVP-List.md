@@ -1,9 +1,9 @@
-FoodiePie, a clone of Yelp, allows users to write reviews and provides very useful information about businesses. A user will be able to find information such as ratings, user reviews, business hours, location of a business on FoodiePie.
+Yelpit, a clone of Yelp, allows users to write reviews and provides very useful information about businesses. A user will be able to find information such as ratings, user reviews, business hours, location of a business on Yelpit.
 
 ## 1) Hosting on Heroku (0.5 day)
 
 ## 2) Business Page (2 days)
-+ Main page of FoodiePie
++ Main page of Yelpit
 + Has a search/location inputs 
 + Display some business categories 
 + Display some business recommendation
