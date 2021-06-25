@@ -1,7 +1,7 @@
 users
 
 |column name     | data type | details                  |
-| :___           | :___      | :___                     |
+| :______________| :___      | :___                     |
 |id	         |integer    |not null, primary key     |
 |username        |string     |not null, indexed, unqiue |
 |email	         |string     |not null, indexed, unique |
@@ -11,3 +11,10 @@ users
 |birthday        |date	     |                          |
 |created_at      |datetime   |not null                  |
 |updated_at      |datetime   |not null                  |
+
+
+|column name | data type   |details  |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
