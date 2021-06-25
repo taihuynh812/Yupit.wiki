@@ -11,3 +11,18 @@
 |birthday       |date     |   |
 |created_at     |datetime |not null   |
 |updated_at     |datetime |not null   |
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unqiue: true`
+
+# Reviews
+
+|column name    |data type   |details              |
+|---|---|---|
+|id	        |integer  |not null, primary key |
+|description    |text     |   |
+|user_id        |integer  |not null, indexed   |
+|created_at     |datetime |not null   |
+|updated_at     |datetime |not null   |
+*index on `user_id`
+
