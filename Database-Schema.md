@@ -1,7 +1,7 @@
 users
 
 |column name | data type	 | details  |
-|____________|____________|__________|
+| ___ | ___ | ___ |
 |id	    |integer	 |not null, primary key |
 |username    |string	 |not null, indexed, unqiue |
 |email	    |string	 |not null, indexed, unique |
