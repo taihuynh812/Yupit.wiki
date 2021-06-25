@@ -1,4 +1,5 @@
 users
+
 |column name | data type	 | details  |
 |____________|____________|__________|
 |id	    |integer	 |not null, primary key |
