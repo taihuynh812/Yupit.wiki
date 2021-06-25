@@ -13,8 +13,16 @@ users
 |updated_at      |datetime   |not null                  |
 
 
-|column name | data type   |details  |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
+|column name    |data type   |details                     |
+|---|---|---|
+|id	        |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
