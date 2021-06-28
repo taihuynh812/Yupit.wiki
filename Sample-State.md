@@ -1,6 +1,7 @@
-Sample Data
+# Sample Data
+
 ***
-     entities: {
+    entities: {
         users: {
             1: {
                 id: 1,
@@ -29,6 +30,7 @@ Sample Data
                 zip_code: 11220,
             },
         },
+
     businesses: {
         1: {
             id: 1,
@@ -65,6 +67,7 @@ Sample Data
             website: "chipotle.com"
         }
     },
+
     reviews: {
         1: {
             id: 1,
