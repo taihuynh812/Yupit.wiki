@@ -1,4 +1,4 @@
-{
+Sample Data
 ***
      entities: {
         users: {
@@ -88,4 +88,3 @@
             business_id: 2
         }
     }
-}
