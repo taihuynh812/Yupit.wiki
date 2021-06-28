@@ -6,23 +6,23 @@
         first_name: "Xiao",
         last_name: "Chen",
         email: Xiaochen@gmail.com,
-        birthday: 10-02-1980
+        birthday: 10-02-1980,
         zip_code: 11223,
       },
       2: {
         id: 2,
         first_name: "Tommy",
         last_name: "Falcon",
-        email: TomFal@hotmail.com
-        birthday: 09-10-1990
+        email: "TomFal@hotmail.com",
+        birthday: 09-10-1990,
         zip_code: 90255
       },
       3: {
         id: 3,
         first_name: "Warren",
         last_name: "Buffet",
-        email: WarrenB@gmail.com
-        zip_code: 11220
+        email: WarrenB@gmail.com,
+        zip_code: 11220,
       },
     },
     businesses: {
@@ -33,19 +33,18 @@
         state: "NY",
         city: "Brooklyn",
         zip: 11209,
-        category: "Restaurant"
+        category: "Restaurant",
         phone_number: 7188332103,
         website: "thaileafbrooklyn.com",
-
       },
       2: {
         id: 2,
         name: "Popeyes Louisiana Kitchen",
         address: "2532 S Figueroa St",
         state: "CA",
-        city: "Los Angeles"
-        zip: 94111
-        category: "Restaurant"
+        city: "Los Angeles",
+        zip: 94111,
+        category: "Restaurant",
         phone_number: 2132616658,
         website: "popeyes.com"
       }
@@ -55,9 +54,9 @@
         name: "Chipotle Mexican Grill",
         address: "185 7th Ave",
         state: "NY",
-        city: "Brooklyn"
-        zip: 11215
-        category: "Restaurant"
+        city: "Brooklyn",
+        zip: 11215,
+        category: "Restaurant",
         phone_number: 3477254450,
         website: "chipotle.com"
       }
@@ -84,6 +83,6 @@
         user_id: 3,
         business_id: 2
       }
-    },
+    }
   }
 }
