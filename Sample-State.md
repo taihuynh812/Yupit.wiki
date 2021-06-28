@@ -1,74 +1,91 @@
-{
-
-  entities: {
-    users: {
-      1: {
-        id: 1,
-        firstName: "Jacob",
-        lastName: "Kent",
-        email: "jgomez@gmail.com",
-        age: 21,
-        location: "San Francisco",
-        imageUrl: ""
-      },
-      2: {
-        id: 2,
-        firstName: "Chris",
-        lastName: "Adam",
-        email: "ca123@yahoo.com",
-        age: 25,
-        location: "Portland",
-        imageUrl: ""
-      }
-    },
+`{
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                firstName: "Xiao",
+                lastName: "Chen",
+                username: 'xiaoxiao1002',
+                email: "Xiaochen@gmail.com",
+                birthday: 10-02-1980,
+                zip_code: 11223
+            },
+            2: {
+                id: 2,
+                first_name: "Tommy",
+                last_name: "Falcon",
+                username: 'FalconX2021',
+                email: "TomFal@hotmail.com",
+                birthday: 09-10-1990,
+                zip_code: 90255
+            },
+            3: {
+                id: 3,
+                first_name: "Warren",
+                last_name: "Buffet",
+                username: 'wealthiestman',
+                email: 'WarrenB@gmail.com',
+                zip_code: 11220,
+            },
+        },
     businesses: {
-      1: {
-        id: 1,
-        name: "House of Prime Rib",
-        category: "Steakhouse",
-        address: "1906 Van Ness Ave",
-        city: "San Francisco",
-        state: "CA",
-        zip_code: 94109,
-        phone_number: (415) 885-4605,
-        imageUrl: ""
-      },
-      2: {
-        id: 2,
-        name: "Sushi Nakazawa",
-        category: "Japanese",
-        address: "23 Commerce St",
-        city: "New York",
-        state: "NY",
-        zip_code: 10014,
-        phone_number: (212) 924-2212,
-        imageUrl: ""
-      }
+        1: {
+            id: 1,
+            name: "Thai Leaf",
+            address: "611 86th St, Brooklyn, NY 11209",
+            state: "NY",
+            city: "Brooklyn",
+            zip: 11209,
+            category: "Restaurant",
+            phone_number: 7188332103,
+            website: "thaileafbrooklyn.com",
+        },
+        2: {
+            id: 2,
+            name: "Popeyes Louisiana Kitchen",
+            address: "2532 S Figueroa St",
+            state: "CA",
+            city: "Los Angeles",
+            zip: 94111,
+            category: "Restaurant",
+            phone_number: 2132616658,
+            website: "popeyes.com"
+        }
+        },
+        3: {
+            id: 3,
+            name: "Chipotle Mexican Grill",
+            address: "185 7th Ave",
+            state: "NY",
+            city: "Brooklyn",
+            zip: 11215,
+            category: "Restaurant",
+            phone_number: 3477254450,
+            website: "chipotle.com"
+        }
     },
     reviews: {
-      1: {
-        id: 1,
-        author_id: 2,
-        business_id: 2,
-        content: "Sushi was great and fresh!!",
-        rating: 5
-      },
-      2: {
-        id: 2,
-        author_id: 1,
-        business_id: 1,
-        content: "Our steak was too overcooked...",
-        rating: 2
-      }
-    },
-    ui: {
-      loading: true/false
-    },
-    errors: {
-      login: ["Incorrect username/password"]
-    },
-    session: { currentUserId: 2 }
-  }
-
+        1: {
+            id: 1,
+            body: "The pad thai was really good",
+            rating: 5,
+            user_id: 1,
+            business_id: 1
+        },
+        2: {
+            id: 2,
+            body: "Best fried chicken in town",
+            rating: 5,
+            user_id: 2,
+            business_id: 2
+        },
+        3: {
+            id: 3,
+            body: "sandwich was too spicy",
+            rating: 3,
+            user_id: 3,
+            business_id: 2
+        }
+    }
 }
-
+`
