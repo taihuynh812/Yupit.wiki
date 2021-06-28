@@ -4,6 +4,8 @@
 |---|---|---|
 |id	        |integer  |not null, primary key   |
 |username       |string   |not null, indexed, unqiue    |
+|firstname      |string   |not null,     |
+|lastname       |string   |not null,     |
 |email	        |string   |not null, indexed, unqiue    |
 |password_digest|string   |not null   |
 |session_token  |string   |not null, indexed, unique   |
