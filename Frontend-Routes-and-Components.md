@@ -1,5 +1,5 @@
 * `/`
-** Main page
+> * Main page
 * `/login`
 ** SessionForm
 
