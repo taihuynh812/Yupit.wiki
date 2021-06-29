@@ -12,10 +12,8 @@
 > 1. BusinessComponent
 > 2. ReviewForm
 > 3. ReviewIndex
-* `/reviews/new`
-> 1. ReviewForm
 * `/reviews/:reviewId`
 > 1. ReviewComponent
-* `/reviews/edit`
+* `/reviews/:reviewId/edit`
 > 1. ReviewForm
 
