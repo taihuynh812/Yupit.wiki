@@ -1,16 +1,16 @@
-Yelpit, a clone of Yelp, allows users to write reviews and provides very useful information about businesses. A user will be able to find information such as ratings, user reviews, business hours, location of a business on Yelpit.
+Yupit, a clone of Yelp, allows users to write reviews and provides very useful information about businesses. A user will be able to find information such as ratings, user reviews, business hours, location of a business on Yupit.
 
 ## 1) Hosting on Heroku (0.5 day)
 
 ## 2) Business Page (2 days)
-+ Main page of Yelpit
++ Main page of Yupit
 + Has a search/location inputs 
 + Display some business categories 
 + Display some business recommendation
 
 ## 3) Search/filters (2 days)   
 + Display search result based on keywords inputted
-+ Could display search result based on input (name vs category)
++ Could display search results based on input (name vs category)
 + Filter search results to match business attributes that the user is looking for
 
 ## 4a) Reviews/ratings (2 days)
