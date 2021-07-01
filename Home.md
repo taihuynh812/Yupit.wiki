@@ -1,6 +1,6 @@
-Welcome to the Yelpit wiki!
+Welcome to the Yupit wiki!
 
-# Yelpit Design Documents
+# Yupit Design Documents
 
 + [MVP List](https://github.com/taihuynh812/FoodiePie/wiki/MVP-List)  
 + [Database Schema](https://github.com/taihuynh812/FoodiePie/wiki/Database-Schema)   
