@@ -12,7 +12,6 @@
 |zipcode        |integer  |not null   |
 |created_at     |datetime |not null   |
 |updated_at     |datetime |not null   |
-
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unqiue: true`
@@ -25,12 +24,39 @@
 |id	        |integer  |not null, primary key   |
 |name           |string   |not null, indexed, unqiue|
 |address        |string   |not null|
-|category       |string   |not null|
+|city           |string   |not null|
+|state          |string   |not null|
+|zipcode        |integer  |not null|
 |phone          |integer  |not null|
 |website        |string   |        |
+|lat            |float    |not null|
+|long           |float    |not null|
 |created_at     |datetime |not null|
 |updated_at     |datetime |not null|
 * index on `name, unique: true`
+* has_many `reviews`
+* has_many `business_categories`
+* has_many `categories`
+
+# Categories
+
+|column name    |data type   |details              |
+|---|---|---|
+|id	        |integer  |not null, primary key   |
+|category       |string   |not null |
+* has_many `business_categories`
+* has_many `businesses`
+
+# Business_Categories
+
+|column name    |data type   |details              |
+|---|---|---|
+|id	        |integer  |not null, primary key   |
+|business_id    |integer  |not null, indexed |
+|category_id    |integer  |not null, indexed |
+
+* belongs_to `business`
+* belongs_to `category`
 
 # Reviews
 
@@ -43,6 +69,7 @@
 |business_id    |integer  |not null, indexed   |
 |created_at     |datetime |not null   |
 |updated_at     |datetime |not null   |
-* `user_id` references `users`
 * index on `user_id`
-
+* index on `business_id`
+* belongs_to `business`
+* belongs_to `user`
