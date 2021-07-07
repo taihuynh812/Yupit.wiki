@@ -93,7 +93,7 @@
 
 ***
     errors: {
-        session: []. }
+        session: [] }
 ***
     session: {
 
