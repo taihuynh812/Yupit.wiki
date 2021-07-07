@@ -93,14 +93,11 @@
 
 ***
     errors: {
-
-        session: []
-}
+        session: []. }
 ***
     session: {
 
-        id: 1
-   }
+        id: 1   }
 ***
     ui: {  }
 
