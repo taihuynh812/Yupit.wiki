@@ -31,8 +31,7 @@
                 zip_code: 11220,
             },
         },
-
-    businesses: {
+        businesses: {
         1: {
             id: 1,
             name: "Thai Leaf",
@@ -68,8 +67,7 @@
             website: "chipotle.com"
         }
     },
-
-    reviews: {
+        reviews: {
         1: {
             id: 1,
             body: "The pad thai was really good",
@@ -92,3 +90,16 @@
             business_id: 2
         }
     }
+
+    errors: {
+        session: []
+   }
+
+    session: {
+        id: 1
+   }
+
+    ui: {
+
+   }
+
