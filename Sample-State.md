@@ -95,7 +95,7 @@
     errors: {
 
         session: []
-   }
+}
 ***
     session: {
 
