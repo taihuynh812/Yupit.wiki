@@ -2,33 +2,40 @@ Yupit, a clone of Yelp, allows users to write reviews and provides very useful i
 
 ## 1) Hosting on Heroku (0.5 day)
 
-## 2) Business Page (2 days)
-+ Main page of Yupit
-+ Has a search/location inputs 
-+ Display some business categories 
-+ Display some business recommendation
+## 2) Splash/User Authentication (2 days)
++ Homepage
++ contains nav bar where users will use to log in/signup
++ search bar on the top half of the page
++ business index on the bottom half of the page
 
-## 3) Search/filters (2 days)   
-+ Display search result based on keywords inputted
-+ Could display search results based on input (name vs category)
-+ Filter search results to match business attributes that the user is looking for
+## 3) Business Page (2 days)
++ Business show page
++ Contains all information of a business -  name, address, phone, lat/long, website, category
++ Contains a small google map that user and expand
++ User reviews index on bottom of the page
 
-## 4a) Reviews/ratings (2 days)
-+ Does not require logged in to see reviews/ratings
-+ Require user to be logged in for writing reviews
-+ Display other users' reviews/ratings for a business
+## 4) Reviews/ratings (2 days)
++ Located inside a business show page
++ Users will be able to read reviews/ratings, does not require log in
++ Logged in users will be able to create, update and delete their own reviews
 
-## 4b) Mark reviews funny/cool/useful etc (1 day)
+## 5) Search/filters (2 days)   
++ Search bar will be located in the splash/homepage
++ Filter search results to match inputted keywords to business names or categories
+
+## 6) Map (1 day)
++ Display google map that shows a pin on the map showing the business location
+
+## 7) Production README (0.5 day)
+
+## 8) Mark reviews funny/cool/useful etc (1 day)
 + Require user to be logged in to react to a review
 + Provide different reactions that a user can select to react 
 
-## 5) Map (1 day)
-+ Display google map of the business location
-
-## 6) Profile (1 day)
+## 9) Profile (1 day)
 + User can bookmark a business, which will show up in the profile
 + Profile will provide all the reviews that the current user has written 
 
-## 7) Production README (0.5 day)
+
 
 
